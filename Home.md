@@ -33,7 +33,7 @@ github page
 
  html a (超連結)
 
-ex:[s40523238](https://s40523238.github.io/)
+ex:[s40523246](https://s40523246.github.io/)
 
 # Week 3
 
